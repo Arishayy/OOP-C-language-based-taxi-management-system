@@ -1,0 +1,18 @@
+User: fatima
+Pickup: Shadman, Drop: North Karachi
+Driver: Zara Sheikh, Rating: 4.6
+Vehicle: Economy, Rate: 100 PKR/km
+Distance: 5 km, Fare: 450 PKR
+-------------------------
+User: arisha
+Pickup: Shadman, Drop: Nagan
+Driver: Asad Raza, Rating: 4
+Vehicle: Comfort, Rate: 150 PKR/km
+Distance: 7 km, Fare: 900 PKR
+-------------------------
+User: rania
+Pickup: Shadman, Drop: Ayesha Manzil
+Driver: Sara Ahmed, Rating: 4.8
+Vehicle: Comfort, Rate: 150 PKR/km
+Distance: 4 km, Fare: 400 PKR
+-------------------------
